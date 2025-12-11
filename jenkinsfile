@@ -1,0 +1,15 @@
+pipeline{
+        agent any 
+        stages{
+              stage("job1"){
+                  steps{
+                   echo"HELLO JENKINS"
+}}
+ stage("job2"){
+                  steps{
+                   echo"HELLO BOSS"
+          }
+ }
+}
+}
+
